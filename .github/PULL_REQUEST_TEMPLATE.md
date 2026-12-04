@@ -3,8 +3,7 @@
 
 ## Why
 <!-- Why are we doing this? -->
-Closes #
-- [ ] Every box in the linked issue's merge gate is ticked
+Linear: <!-- issue ID, e.g. CON-123. A branch named from the Linear issue links it too. -->
 
 ## Approach
 <!-- Options considered, which one we chose and why. Risks, and anything hard to reverse (data model, public APIs). -->
