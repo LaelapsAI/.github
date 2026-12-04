@@ -6,19 +6,21 @@ contributions are by arrangement; to report a security issue, see
 
 ## Issues
 
-Open an issue with one of the forms: **Bug**, **Feature**, **Task** or
-**Epic**. Each sets the matching issue type and adds the issue to the team's
-board. Describe the outcome, not the solution, and fill in "Done when". An
-Epic groups the issues that together deliver one outcome; the work happens in
-its sub-issues.
+The team tracks work in Linear, not in GitHub Issues. Members report bugs in
+the team's bug channel, which files them to Linear, and start features from a
+Linear issue in the owning team. Describe the outcome, not the solution, and
+fill in "Done when". `LaelapsAI/locomotion` still uses GitHub Issues with its
+own forms.
 
 ## Pull requests
 
-- Link the issue it belongs to with `Closes <repo>#<number>` in the
-  description.
-- Set an assignee and at least one descriptive label.
+- Work on the branch name Linear gives the issue and put the issue ID in the
+  title (for example `CON-123: short title`). Linear links the pull request
+  and moves the issue. A small fix without an issue gets one when it merges.
 - Fill in every section of the pull request template.
 - Get the review the repository requires (code owners) and green CI.
+- Merging does not close the issue: the tech lead closes it and product
+  accepts it.
 
 Members find the full conventions in the internal `LaelapsAI/claude-plugins`
 repository (`plugins/laelaps-product/skills/product/conventions.md`).

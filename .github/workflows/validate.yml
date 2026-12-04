@@ -1,5 +1,5 @@
-# Schema-checks the org-default issue forms: a broken form breaks issue
-# creation in every repository that uses them.
+# Schema-checks the org-default issue template config: a broken config breaks
+# the New issue page in every repository that uses it.
 name: validate
 
 on:
@@ -11,16 +11,11 @@ permissions:
   contents: read
 
 jobs:
-  issue-forms:
+  issue-config:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - name: Issue forms
-        run: >-
-          pipx run --spec check-jsonschema==0.39.0 check-jsonschema
-          --builtin-schema vendor.github-issue-forms
-          $(find .github/ISSUE_TEMPLATE -name '*.yml' ! -name config.yml)
       - name: Issue template config
         run: >-
           pipx run --spec check-jsonschema==0.39.0 check-jsonschema

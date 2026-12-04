@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Work is tracked in Linear
+    url: https://github.com/LaelapsAI/.github/blob/main/CONTRIBUTING.md
+    about: The Laelaps team tracks bugs and features in Linear, not in GitHub Issues. See CONTRIBUTING.md.
   - name: Report a security vulnerability
     url: https://github.com/LaelapsAI/.github/blob/main/SECURITY.md
     about: Please don't open a public issue. Follow the security policy to report it privately.
